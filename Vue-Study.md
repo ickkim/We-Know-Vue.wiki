@@ -1,5 +1,5 @@
 
-# Vue Study
+함께 Vue 공부한 내용을 공유해보아요. 같이 하시고픈 분은 연락주세요(sungick@gmail.com).
 
 ## Vue libraries
 ### 1. Vuex
