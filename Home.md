@@ -10,6 +10,6 @@
 
 ## [Webpack](https://github.com/We-Know-JS/We-Know-Vue/wiki/webpack)
 
-## [서버사이드 렌더링(SSR)](https://github.com/We-Know-JS/We-Know-Vue/wiki/ssr)
+## [서버사이드 렌더링(SSR)](https://github.com/ickkim/VueStudy-Seoul/wiki/ssr)
 
 
